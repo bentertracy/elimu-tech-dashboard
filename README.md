@@ -1,16 +1,11 @@
-# React + Vite
+Kindly find my submission for the ElimuTech Test in this repository. A few notes on my approach:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I've used React.js and CSS. I didn't include any dedicated backend components, but I've set up a JSON array using dummy data to simulate the database.
 
-Currently, two official plugins are available:
+I've used the useState hook to manage the asset list and implement search and status toggle functionality.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The search bar filters assets dynamically by item name or assigned intern. The status button updates availability directly in the component state. Styling is done using basic CSS with a blue, orange, and white theme for a look that is consistent with ElimuTech's branding.
 
-## React Compiler
+I've also included a separate SQL query file to demonstrate how available laptop assets could be selected in a real database.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Thank you.
