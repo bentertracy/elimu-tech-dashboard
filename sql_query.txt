@@ -1,0 +1,4 @@
+SELECT *
+FROM Assets
+WHERE Status = 'Available'
+AND Category = 'Laptop';
